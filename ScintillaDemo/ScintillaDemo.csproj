@@ -1,0 +1,27 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net48</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <LangVersion>7.3</LangVersion>
+    <RootNamespace>ScintillaDemo</RootNamespace>
+    <AssemblyName>ScintillaDemo</AssemblyName>
+    <PlatformTarget>x64</PlatformTarget>
+    <!-- x64 matches the DLLs shipped in wscite564.zip. Change to x86 if you
+         downloaded the 32-bit Scintilla/Lexilla binaries. -->
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\ScintillaWrapper\ScintillaWrapper.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- Copy sample documents next to the executable. -->
+    <None Include="Samples\**\*" CopyToOutputDirectory="PreserveNewest" />
+    <!-- Drop Scintilla.dll + Lexilla.dll (or SciLexer.dll) into the Native
+         folder and they are copied beside the exe automatically. -->
+    <None Include="Native\**\*.dll" CopyToOutputDirectory="PreserveNewest" Link="%(Filename)%(Extension)" />
+  </ItemGroup>
+
+</Project>

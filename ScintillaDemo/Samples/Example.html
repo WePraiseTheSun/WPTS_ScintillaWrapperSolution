@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>Scintilla Wrapper Demo Page</title>
+    <style>
+        body { font-family: sans-serif; margin: 2rem; }
+        .highlight { background: #ffef9e; }
+    </style>
+</head>
+<body>
+    <!-- Sample HTML: tags, attributes, embedded script -->
+    <h1 id="main-title" class="highlight">Hello, Scintilla!</h1>
+    <p>This page demonstrates <strong>HTML highlighting</strong> including
+       entities like &amp; and &copy;.</p>
+
+    <ul>
+        <li>Tags and attributes</li>
+        <li>Comments</li>
+        <li>Embedded JavaScript</li>
+    </ul>
+
+    <script>
+        // Embedded JS is styled by the hypertext lexer too.
+        function greet(name) {
+            const message = "Hello, " + name + "!";
+            console.log(message);
+            return message.length > 10;
+        }
+        greet("world");
+    </script>
+</body>
+</html>

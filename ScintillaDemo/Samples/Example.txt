@@ -1,0 +1,12 @@
+Scintilla Wrapper Demo — plain text sample
+==========================================
+
+This file uses no lexer (Language = None). Use the Language menu to
+switch highlighting modes, the Themes menu to change colors, and the
+Tools menu to explore markers, indicators, autocompletion, call tips
+and the raw wrapper API.
+
+TODO items in this document are picked up by
+Tools > API Demonstrations > Simulate Compiler Diagnostics.
+
+FIXME lines are marked as errors by the same command.

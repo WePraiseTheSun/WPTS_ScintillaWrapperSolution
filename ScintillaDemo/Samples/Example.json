@@ -1,0 +1,18 @@
+{
+  "project": "ScintillaWrapper",
+  "version": "1.0.0",
+  "stable": true,
+  "downloads": 12500,
+  "homepage": "https://www.scintilla.org/",
+  "tags": ["editor", "winforms", "wrapper"],
+  "settings": {
+    "tabSize": 4,
+    "useTabs": false,
+    "theme": null,
+    "zoomRange": [-10, 20]
+  },
+  "contributors": [
+    { "name": "Jane Developer", "commits": 214 },
+    { "name": "John Coder", "commits": 97 }
+  ]
+}

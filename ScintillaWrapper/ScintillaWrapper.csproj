@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net48</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <LangVersion>7.3</LangVersion>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <RootNamespace>ScintillaWrapper</RootNamespace>
+    <AssemblyName>ScintillaWrapper</AssemblyName>
+    <Version>1.0.0</Version>
+    <Authors>ScintillaWrapper Contributors</Authors>
+    <Description>Object-oriented WinForms wrapper for the native Scintilla editing engine (Scintilla.dll + Lexilla.dll or legacy SciLexer.dll).</Description>
+    <NoWarn>1591</NoWarn>
+  </PropertyGroup>
+
+</Project>

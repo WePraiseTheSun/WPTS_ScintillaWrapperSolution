@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Sample XML: declarations, tags, attributes, CDATA, entities -->
+<catalog xmlns="urn:example:books">
+  <book id="bk101" category="fiction">
+    <title>The Wrapped Editor</title>
+    <author>Jane Developer</author>
+    <price currency="USD">29.95</price>
+    <description><![CDATA[Contains <unescaped> markup & symbols.]]></description>
+  </book>
+  <book id="bk102" category="reference">
+    <title>Scintilla &amp; Friends</title>
+    <author>John Coder</author>
+    <price currency="EUR">42.00</price>
+  </book>
+</catalog>
